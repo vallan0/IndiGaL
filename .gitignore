@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment files
+.env
+
+# Linux
+*.swp
+.DS_Store
+
+# Build output
+dist/
+build/
